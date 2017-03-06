@@ -10,7 +10,7 @@ TechX är ett företag som säljer Datautrustning för "Teknik nördar" runt om 
 
 ### Målgrupper och deras mål
 
-TechX är till för alla åldrar sålänge du älskar tekniken och framtiden. 
+TechX är till för alla åldrar sålänge du älskar tekniken och framtiden. Målgruppens mål är att enkelt kunna beställa de hetaste teknikprodukterna online för ett billigt pris. De vill även kunna 
 
 ## Personas & Scenarios
 
