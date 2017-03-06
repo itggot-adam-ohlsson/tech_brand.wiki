@@ -23,6 +23,9 @@ En stor konflikt som kommer att uppstå är personer som inte kommer förstå si
 ## Personas & Scenarios
 
 ![Persona1](https://github.com/itggot-adam-ohlsson/tech_brand/blob/master/misc/Persona1.png)
+Mathias är 24 år gammal och jobbar på 
+
+![Persona2](https://github.com/itggot-adam-ohlsson/tech_brand/blob/master/misc/Persona2.png)
 
 ## Stilguide
 
