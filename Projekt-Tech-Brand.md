@@ -37,7 +37,7 @@ Mathias har precis kommit hem från jobbet på Ica och känner för att starta e
 
 Erica är en 32-årig tre barns mamma som precis börjat att träna. Just nu är hon mamma ledig men hennes man Peter jobbar på Pac AB som har hela 3000 personer anställda runt om i världen. På fritiden gillar Erica att läsa böcker och bada i havet eller i simhallen. Hon bor tillsammans med familjen på Lidingö och jobbar i vanliga fall med deklaretion. Erica har det väldigt jobbigt med alla 3 barnen hemma som är 6, 4 och 8 månader gamla samtidigt som pappa Peter jobbar väldigt mycket för att få ekonomin att hålla i hemmet. Ericas högsta dröm är att åka iväg med hela familjen till Thailand för att sola och bada.
 
-Hennes mål är även att skaffa en ny och enkel stegräknare till träningen hon har börjat med.
+Hennes **mål** är även att skaffa en ny och enkel stegräknare till träningen hon har börjat med.
 
 ### Scenario
 
