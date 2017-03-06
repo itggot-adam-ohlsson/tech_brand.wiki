@@ -26,9 +26,11 @@ En stor konflikt som kommer att uppstå är personer som inte kommer förstå si
 
 Mathias är 24 år gammal och jobbar på Ica Maxi i Malmö, på Cypressvägen. Han är lagerchef och på fritiden jobbar han extra som "Streamer" på twitch.tv. Mathias är alltså en ultimat spelfantast med flera års erfarenhet inom dataspelet Counterstrike. Han lever ensam med sin hund sixten på rundvägen 53 i Malmö, nära Turning turso. Mathias hatar när internetet laggar men har inte råd med en bättre router. 
 
-Mathias mål är att hitta en sidan med bra routrar för ett resonabelt pris.
+Mathias **mål** är att hitta en sidan med bra routrar för ett resonabelt pris.
 
 ![Persona2](https://github.com/itggot-adam-ohlsson/tech_brand/blob/master/misc/Persona2.png)
+
+Erica är en 32-årig tre barns mamma som precis börjat att träna. Just nu är hon mamma ledig men hennes man Peter jobbar på Pac AB som har hela 3000 personer anställda runt om i världen. På fritiden gillar Erica att läsa böcker och bada i havet eller i simhallen. Hon bor tillsammans med familjen på Lidingö och jobbar i vanliga fall med deklaretion. 
 
 ## Stilguide
 
