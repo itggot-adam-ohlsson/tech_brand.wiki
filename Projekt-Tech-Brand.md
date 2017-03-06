@@ -23,7 +23,9 @@ En stor konflikt som kommer att uppstå är personer som inte kommer förstå si
 ## Personas & Scenarios
 
 ![Persona1](https://github.com/itggot-adam-ohlsson/tech_brand/blob/master/misc/Persona1.png)
-Mathias är 24 år gammal och jobbar på 
+Mathias är 24 år gammal och jobbar på Ica Maxi i Malmö, på Cypressvägen. Han är lagerchef och på fritiden jobbar han extra som "Streamer" på twitch.tv. Mathias är alltså en ultimat spelfantast med flera års erfarenhet inom dataspelet Counterstrike. Han lever ensam med sin hund sixten på rundvägen 53 i Malmö, nära Turning turso. Mathias hatar när internetet laggar men har inte råd med en bättre router. 
+
+Mathias mål är att hitta en sidan med bra routrar för ett resonabelt pris.
 
 ![Persona2](https://github.com/itggot-adam-ohlsson/tech_brand/blob/master/misc/Persona2.png)
 
