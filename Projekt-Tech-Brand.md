@@ -30,7 +30,7 @@ Mathias **mål** är att hitta en sidan med bra routrar för ett resonabelt pris
 
 ### Scenario
 
-Mathias har precis kommit hem från jobbet på Ica och känner för att starta en "stream". Han startar datorn och loggar in på Twitch.tv. Han öppnar senare OBS(Open broadcast software) som är en applikation för att streama innehållet på sin skärm. Han sätter igång streamen
+Mathias har precis kommit hem från jobbet på Ica och känner för att starta en "stream". Han startar datorn och loggar in på Twitch.tv. Han öppnar senare OBS(Open broadcast software) som är en applikation för att streama innehållet på sin skärm. Han sätter igång streamen och flera 100 personer börjar komma in för att titta på när han spelar. Plötsligt blir Mathias väldigt törstig så han går ut till köket för att hämta en läsk. Han öppnar sedan läsken och när han kommer tillbaka har streamen stoppats pga. hans internet uppkoppling. 
 
 ![Persona2](https://github.com/itggot-adam-ohlsson/tech_brand/blob/master/misc/Persona2.png)
 
