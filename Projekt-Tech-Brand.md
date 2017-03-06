@@ -22,7 +22,7 @@ En stor konflikt som kommer att uppstå är personer som inte kommer förstå si
 
 ## Personas & Scenarios
 
-
+![Persona1](https://github.com/itggot-adam-ohlsson/tech_brand/blob/master/misc/Persona1.png)
 
 ## Stilguide
 
