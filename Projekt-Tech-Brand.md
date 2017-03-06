@@ -6,7 +6,7 @@ Idén för detta projektet blir att skapa en mobil/desktop sida för ett tech f�
 
 ### TechX
 
-TechX är ett företag som säljer Datautrustning för "Teknik nördar" runt om i Sverige med allt från färdigbyggda datorer till Smarta teknikprylar för träningsentusiaster.
+TechX är ett företag som säljer Datautrustning för "Teknik nördar" runt om i Sverige med allt från färdigbyggda datorer till Smarta teknikprylar för träningsentusiaster. Vi är till för att utveckla framtiden!
 
 ### Målgrupper och deras mål
 
@@ -20,7 +20,9 @@ Gällande sidan vill vi visa på modernitet och smidighet samtidigt som den är 
 
 ### Konflikter mellan målgrupp och företag
 
-En stor konflikt som kommer att uppstå är personer som inte kommer förstå sidans egna stilguide. Vi på TechX kommer försöka att undvika stora delar av detta genom att göra knappar på sidan tydliga för en enklare navigering. De kan även vara svårt för våra användare att hitta de man söker så vi kommer även att ha en tydlig kategorisering, samt ett sökfält. Någon kommer någon gång behöva direktsupport även när onlinechatten är stängd och för att lösa detta problem kommer vi att ha en stor FAQ(Frequently asked questions) bas på sidan. 
+En stor konflikt som kommer att uppstå är personer som inte kommer förstå sidans egna stilguide. Vi på TechX kommer försöka att undvika stora delar av detta genom att göra knappar på sidan tydliga för en enklare navigering. De kan även vara svårt för våra användare att hitta de man söker så vi kommer även att ha en tydlig kategorisering, samt ett sökfält. Någon kommer någon gång behöva direktsupport även när onlinechatten är stängd och för att lösa detta problem kommer vi att ha en stor FAQ(Frequently asked questions) bas på sidan.
+
+En kund har en produkt som de inte vill ha längre av någon anledning och vi kommer därför som ingen annan sida ha både återlämning av produkt mot en prisvärd pengarsumma eller så kommer man även kunna lägga upp sin produkt och hoppas på att någon annan vill göra ett "byte". Vi kallar den nya affärsidén för TechSwitch. 
 
 ## Personas & Scenarios
 
