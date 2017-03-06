@@ -16,6 +16,8 @@ TechX är till för alla åldrar sålänge du älskar tekniken och framtiden. M�
 
 TechX mål är att kunna leverera den snabbaste och smidigaste tekniken online utan extra kostnader eller frakt. Vårat mål är även att ta våra kunder in till framtiden och ge den support och kunskap de behöver. Vi vill helt enkelt vara med och göra världen till modernare ställe.
 
+Gällande sidan vill vi visa på modernitet och smidighet samtidigt som den är tydlig för användaren. Ljusa utseende för den som läser i mörker men även mörka färger för att få den mysiga känslan man vill ha när man ska inskaffa en ny produkt.
+
 ### Konflikter mellan målgrupp och företag
 
 En stor konflikt som kommer att uppstå är personer som inte kommer förstå sidans egna stilguide. Vi på TechX kommer försöka att undvika stora delar av detta genom att göra knappar på sidan tydliga för en enklare navigering. De kan även vara svårt för våra användare att hitta de man söker så vi kommer även att ha en tydlig kategorisering, samt ett sökfält. Någon kommer någon gång behöva direktsupport även när onlinechatten är stängd och för att lösa detta problem kommer vi att ha en stor FAQ(Frequently asked questions) bas på sidan. 
