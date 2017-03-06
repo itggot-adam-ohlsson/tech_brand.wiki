@@ -42,6 +42,3 @@ Hennes **mål** är även att skaffa en ny och enkel stegräknare till träninge
 ### Scenario
 
 Erica känner sig trött och ingen är hemma för att alla barnen är hos sin mormor. Hon bestämmer sig för att ta en tupplur men precis då ringer telefonen. Det är hennes kompis Annika som ringer och undrar hur hon mår. Erica förklarar att det är väldigt jobbigt hemma just nu och att hon skulle behöva barnvakt i flera veckor. Annika försöker hjälpa henne och berätta att det är jobbigt i början med 3 barn men att man vänjer sig efter ett tag. Erica lägger sedan på och går och lägger sig. När hon sedan vaknar är klockan redan 11 på kvällen och alla barnen ligger redan i säng. Mormorn sitter ute i soffan och förklarar att det är lugnt och att hon har förståelse för att Erica somnade.
-
-## Stilguide
-
