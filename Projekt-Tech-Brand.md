@@ -4,7 +4,7 @@ Idén för detta projektet blir att skapa en mobil/desktop sida för ett tech f�
 
 ## Målanalys
 
-### Tech Brand
+### TechX
 
 TechX är ett företag som säljer Datautrustning för "Teknik nördar" runt om i Sverige med allt från färdigbyggda datorer till Smarta teknikprylar för träningsentusiaster.
 
