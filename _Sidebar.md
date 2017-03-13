@@ -1,0 +1,1 @@
+* [Idé](https://github.com/itggot-adam-ohlsson/tech_brand/wiki/Projekt-Tech-Brand#id%C3%A9)
