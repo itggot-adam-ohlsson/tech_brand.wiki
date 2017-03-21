@@ -25,23 +25,23 @@ Navigeringsfältet skall också ha ett navigerings content som ska ha en bredd p
 
 ### Header egenskaper:
 Width: 100vw  
-Height: 156px + (52px, navigeringsfältet)
-Align-content: center
-Flex-direction: column
+Height: 156px + (52px, navigeringsfältet)  
+Align-content: center  
+Flex-direction: column  
 Färg: #FFFFFF eller white
 
 ### Header content egenskaper:
-`Width: 65vw / Max-width: 1300px`
-`Height: 156px`
-`Flex-direction: row`
-`Padding: 0 16px 0 16px`
+`Width: 65vw / Max-width: 1300px`  
+`Height: 156px`  
+`Flex-direction: row`  
+`Padding: 0 16px 0 16px`  
 `Justify-content: space-between`
 
 ### Navigeringsfältet
-Width: 100vw
-Height: 52px
-Justify-content: center
-Align-items: center
+Width: 100vw  
+Height: 52px  
+Justify-content: center  
+Align-items: center  
 Färg: Secondary
 
 ### Navigerings content
