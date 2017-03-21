@@ -114,3 +114,9 @@ Display knappar är till för de knappar som är lite större och ska synas mer 
 `Färg: Secondary`  
 `Text: 15px #FFFFFF`  
 `Skugga: 4px 6px #000 opacity: 0.2`
+
+## Huvud content
+`Width: 65vw / Max-width: 1300px`  
+`Padding: 16px`  
+`Färg: #FFFFFF` 
+`Skugga: 4px 6px #000 opacity: 0.2`
