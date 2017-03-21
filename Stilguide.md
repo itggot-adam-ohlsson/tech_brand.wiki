@@ -31,62 +31,62 @@ Navigeringsfältet skall också ha ett navigerings content som ska ha en bredd p
 `Färg: #FFFFFF eller white`
 
 ### Header content egenskaper:
-`Width: 65vw / Max-width: 1300px`  
+`Width: 65vw / Max-width: 1300px`    
 `Height: 156px`  
 `Flex-direction: row`  
 `Padding: 0 16px 0 16px`  
 `Justify-content: space-between`
 
 ### Navigeringsfältet
-`Width: 100vw ` 
-`Height: 52px  `
-`Justify-content: center  `
-`Align-items: center  `
+`Width: 100vw`   
+`Height: 52px`  
+`Justify-content: center`  
+`Align-items: center`  
 `Färg: Secondary`
 
 ### Navigerings content
-`Width: 65vw / Max-width: 1300px  `
-`Height: 52px  `
-`Justify-content: flex-start  `
-`Align-items: center  `
-`Flex-direction: row  `
+`Width: 65vw / Max-width: 1300px`  
+`Height: 52px`  
+`Justify-content: flex-start`  
+`Align-items: center`  
+`Flex-direction: row`  
 `Padding: 0px 16px 0px 16px`
 
 ### Navigeringsflikar 
-`Width: 100px  `
-`Height: 52px  `
-`Padding: 16px (För att få ljuseffekten under när man hovrar över.)  `
-`Färg: Secondary  `
-`Text färg: #FFFFFF eller white  `
-`Justify-content: center  `
-`Align-content: center  `
+`Width: 100px`  
+`Height: 52px`  
+`Padding: 16px (För att få ljuseffekten under när man hovrar över.)`  
+`Färg: Secondary`  
+`Text färg: #FFFFFF eller white`  
+`Justify-content: center`  
+`Align-content: center`  
 `(Hover: Backgrounds-color: #FFFFFF eller white, opacity: 0.2 (Transition: 0.1s)`
 
 ### LOGO
-`Bild: Max-width: 150px / Max-height: 52px`  
-(Bild måste vara simpel och inga överdrivna detaljer. Helst namnet på företaget för att göra det tydligt för användaren.)  `Text: Font storlek: 30px, text färg: #212121 `
+`Bild: Max-width: 150px / Max-height: 52px`    
+(Bild måste vara simpel och inga överdrivna detaljer. Helst namnet på företaget för att göra det tydligt för användaren.)    `Text: Font storlek: 30px, text färg: #212121`
 
 ## Sökfält
 Sökfältet är ett fält som innehåller inputfält & en sökknapp. Söknappen ska vara längst till höger.
 
 ### Sökfält Egenskaper
-`Width: 300px ` 
-`Height: 52px  `
-`Border: 1px solid #212121  `
+`Width: 300px`   
+`Height: 52px`  
+`Border: 1px solid #212121`  
 `Padding: 2px`
 
 ### Inputfält
-`Type: search ` 
-`Width: 300px - 52px ` 
-`Height: 52px ` 
+`Type: search`   
+`Width: 300px - 52px`   
+`Height: 52px`   
 `Font storlek: 20px #212121`
 
 ### Sökknapp
-`Width: 52px ` 
-`Height: 52px  `
-`Justify-content: center ` 
-`Align-content: center`  
-`Färg: Secondary ` 
+`Width: 52px`   
+`Height: 52px`  
+`Justify-content: center`   
+`Align-content: center`    
+`Färg: Secondary`   
 `Icon: 24px`
 
 ## Display knappar
