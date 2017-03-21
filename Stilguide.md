@@ -115,8 +115,17 @@ Display knappar är till för de knappar som är lite större och ska synas mer 
 `Text: 15px #FFFFFF`  
 `Skugga: 4px 6px #000 opacity: 0.2`
 
+# Huvud container
+
+## Huvud container
+Detta är containern som innehåller allt på sidan och är "barn" till body.
+Width: 100vw
+Flex-direction: column
+Align-items: center
+
 ## Huvud content
 `Width: 65vw / Max-width: 1300px`  
 `Padding: 16px`  
+`Flex-direction: column`  
 `Färg: #FFFFFF` 
 `Skugga: 4px 6px #000 opacity: 0.2`
