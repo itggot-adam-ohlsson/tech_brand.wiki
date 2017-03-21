@@ -129,3 +129,15 @@ Detta är containern som innehåller allt på sidan och är "barn" till body.
 `Flex-direction: column`  
 `Färg: #FFFFFF` 
 `Skugga: 4px 6px #000 opacity: 0.2`
+
+## Media
+Media är den delen som visas överst i huvud content och är en "slideshow" med viktiga nyheter eller erbjudanden.
+Width: 65vw / Max-width: 1300px
+Height: 300px
+
+## Nyheter & Tips
+Detta är till för att visa alla andra nyheter eller tips till kunderna och ska visas som block i olika höjder men samma bredd. De ska även "fadea" in när man scrollar till de. Detta ska finnas under median.
+
+## Nyhets block
+`Width: 305px`  
+`Skugga: 4px 6px #000 opacity: 0.2`
