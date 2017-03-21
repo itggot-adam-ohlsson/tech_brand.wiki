@@ -83,7 +83,7 @@ Sökfältet är ett fält som innehåller inputfält & en sökknapp. Söknappen 
 `Type: search`   
 `Width: 600px - (40px + 2px)`   
 `Height: 52px`   
-`Font storlek: 20px #212121`  
+`Text: 20px #212121`  
 `Border: none`
 
 ### Sökknapp
@@ -95,7 +95,8 @@ Sökfältet är ett fält som innehåller inputfält & en sökknapp. Söknappen 
 `Border: none`   
 `Icon: 24px`  
 
-## Kundvagn
+## Display knappar
+Display knappar är till för de knappar som är lite större och ska synas mer som exempelvis "Kundvagn".
 `Width: 200px`  
 `Height: 52px`  
 `Färg: #FFFFFF eller white`  
@@ -104,6 +105,12 @@ Sökfältet är ett fält som innehåller inputfält & en sökknapp. Söknappen 
 `Align-content: center`  
 `Icon: 24px`
 
-## Display knappar
-
 ## Knappar
+`Max-width: 150px`  
+`Height: 36px`  
+`Padding: 0 16px 0 16px`  
+`Justify-content: center`  
+`Align-content: center`  
+`Färg: Secondary`  
+`Text: 15px #FFFFFF`  
+`Skugga: 4px 6px #000 opacity: 0.2`
