@@ -58,8 +58,33 @@ Justify-content: center
 Align-content: center
 (Hover: Backgroundscolor: #FFFFFF eller white, opacity: 0.2 (Transition: 0.2s)
 
+### LOGO
+Bild: Max-width: 150px / Max-height: 52px
+(Bild måste vara simpel och inga överdrivna detaljer. Helst namnet på företaget för att göra det tydligt för användaren.)
+Text: Font storlek: 30px, text färg: #212121 
+
 ## Sökfält
-Sökfältet ska 
+Sökfältet är ett fält som innehåller inputfält & en sökknapp. Söknappen ska vara längst till höger.
+
+### Sökfält properties
+Width: 300px
+Height: 52px
+Border: 1px solid #212121
+Padding: 2px
+
+### Inputfält
+Type: search
+Width: 300px - 52px
+Height: 52px
+Font storlek: 20px #212121
+
+### Sökknapp
+Width: 52px
+Height: 52px
+Justify-content: center
+Align-content: center
+Färg: Secondary
+Icon: 24px
 
 ## Display knappar
 
