@@ -24,10 +24,10 @@ Alla komponenter skall gruppas ihop till header content som ska ha en bredd på 
 Navigeringsfältet skall också ha ett navigerings content som ska ha en bredd på 65vw och en left + right padding på 16px.
 
 ### Header egenskaper:
-`Width: 100vw ` 
-`Height: 156px + (52px, navigeringsfältet) ` 
-`Align-content: center  `
-`Flex-direction: column  `
+`Width: 100vw`   
+`Height: 156px + (52px, navigeringsfältet)`   
+`Align-content: center`  
+`Flex-direction: column`  
 `Färg: #FFFFFF eller white`
 
 ### Header content egenskaper:
