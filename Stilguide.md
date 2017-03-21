@@ -23,14 +23,14 @@ Alla komponenter skall gruppas ihop till header content som ska ha en bredd på 
 
 Navigeringsfältet skall också ha ett navigerings content som ska ha en bredd på 65vw och en left + right padding på 16px.
 
-### Header properties:
+### Header egenskaper:
 Width: 100vw
 Height: 156px + (52px, navigeringsfältet)
 Justify-content: center
 Flex-direction: column
 Färg: #FFFFFF eller white
 
-### Header content properties:
+### Header content egenskaper:
 Width: 65vw / Max-width: 1300px
 Height: 156px
 Flex-direction: row
@@ -66,7 +66,7 @@ Text: Font storlek: 30px, text färg: #212121
 ## Sökfält
 Sökfältet är ett fält som innehåller inputfält & en sökknapp. Söknappen ska vara längst till höger.
 
-### Sökfält properties
+### Sökfält Egenskaper
 Width: 300px
 Height: 52px
 Border: 1px solid #212121
