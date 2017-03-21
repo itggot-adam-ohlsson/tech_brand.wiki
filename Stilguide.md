@@ -118,10 +118,10 @@ Display knappar är till för de knappar som är lite större och ska synas mer 
 # Huvud container
 
 ## Huvud container
-Detta är containern som innehåller allt på sidan och är "barn" till body.
-Width: 100vw
-Flex-direction: column
-Align-items: center
+Detta är containern som innehåller allt på sidan och är "barn" till body.  
+`Width: 100vw`  
+`Flex-direction: column`  
+`Align-items: center`
 
 ## Huvud content
 `Width: 65vw / Max-width: 1300px`  
