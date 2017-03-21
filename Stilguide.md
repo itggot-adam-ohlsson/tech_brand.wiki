@@ -31,7 +31,7 @@ Flex-direction: column
 Färg: #FFFFFF eller white
 
 ### Header content egenskaper:
-Width: 65vw / Max-width: 1300px
+Width: 65vw / Max-width: 1300px `br`
 Height: 156px
 Flex-direction: row
 Padding: 0 16px 0 16px
