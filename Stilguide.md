@@ -1,18 +1,18 @@
 # Typography
 
 ## Main font & färg
-Roboto #FFFFFF eller white
+`Roboto #FFFFFF eller white`
 
 ## Secondary font & färg
-Roboto #212121
+`Roboto #212121`
 
 # Färg
 
 ## Main färg
-#FFFFFF eller white
+`#FFFFFF eller white`
 
 ## Secondary färg
-eller teal
+`eller teal`
 
 # Komponenter
 
@@ -24,11 +24,11 @@ Alla komponenter skall gruppas ihop till header content som ska ha en bredd på 
 Navigeringsfältet skall också ha ett navigerings content som ska ha en bredd på 65vw och en left + right padding på 16px.
 
 ### Header egenskaper:
-Width: 100vw  
-Height: 156px + (52px, navigeringsfältet)  
-Align-content: center  
-Flex-direction: column  
-Färg: #FFFFFF eller white
+`Width: 100vw ` 
+`Height: 156px + (52px, navigeringsfältet) ` 
+`Align-content: center  `
+`Flex-direction: column  `
+`Färg: #FFFFFF eller white`
 
 ### Header content egenskaper:
 `Width: 65vw / Max-width: 1300px`  
@@ -38,56 +38,56 @@ Färg: #FFFFFF eller white
 `Justify-content: space-between`
 
 ### Navigeringsfältet
-Width: 100vw  
-Height: 52px  
-Justify-content: center  
-Align-items: center  
-Färg: Secondary
+`Width: 100vw ` 
+`Height: 52px  `
+`Justify-content: center  `
+`Align-items: center  `
+`Färg: Secondary`
 
 ### Navigerings content
-Width: 65vw / Max-width: 1300px  
-Height: 52px  
-Justify-content: flex-start  
-Align-items: center  
-Flex-direction: row  
-Padding: 0px 16px 0px 16px
+`Width: 65vw / Max-width: 1300px  `
+`Height: 52px  `
+`Justify-content: flex-start  `
+`Align-items: center  `
+`Flex-direction: row  `
+`Padding: 0px 16px 0px 16px`
 
 ### Navigeringsflikar 
-Width: 100px  
-Height: 52px  
-Padding: 16px (För att få ljuseffekten under när man hovrar över.)  
-Färg: Secondary  
-Text färg: #FFFFFF eller white  
-Justify-content: center  
-Align-content: center  
-(Hover: Backgrounds-color: #FFFFFF eller white, opacity: 0.2 (Transition: 0.2s)
+`Width: 100px  `
+`Height: 52px  `
+`Padding: 16px (För att få ljuseffekten under när man hovrar över.)  `
+`Färg: Secondary  `
+`Text färg: #FFFFFF eller white  `
+`Justify-content: center  `
+`Align-content: center  `
+`(Hover: Backgrounds-color: #FFFFFF eller white, opacity: 0.2 (Transition: 0.1s)`
 
 ### LOGO
-Bild: Max-width: 150px / Max-height: 52px  
-(Bild måste vara simpel och inga överdrivna detaljer. Helst namnet på företaget för att göra det tydligt för användaren.)  Text: Font storlek: 30px, text färg: #212121 
+`Bild: Max-width: 150px / Max-height: 52px`  
+(Bild måste vara simpel och inga överdrivna detaljer. Helst namnet på företaget för att göra det tydligt för användaren.)  `Text: Font storlek: 30px, text färg: #212121 `
 
 ## Sökfält
 Sökfältet är ett fält som innehåller inputfält & en sökknapp. Söknappen ska vara längst till höger.
 
 ### Sökfält Egenskaper
-Width: 300px  
-Height: 52px  
-Border: 1px solid #212121  
-Padding: 2px
+`Width: 300px ` 
+`Height: 52px  `
+`Border: 1px solid #212121  `
+`Padding: 2px`
 
 ### Inputfält
-Type: search  
-Width: 300px - 52px  
-Height: 52px  
-Font storlek: 20px #212121
+`Type: search ` 
+`Width: 300px - 52px ` 
+`Height: 52px ` 
+`Font storlek: 20px #212121`
 
 ### Sökknapp
-Width: 52px  
-Height: 52px  
-Justify-content: center  
-Align-content: center  
-Färg: Secondary  
-Icon: 24px
+`Width: 52px ` 
+`Height: 52px  `
+`Justify-content: center ` 
+`Align-content: center`  
+`Färg: Secondary ` 
+`Icon: 24px`
 
 ## Display knappar
 
