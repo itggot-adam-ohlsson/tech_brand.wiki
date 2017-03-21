@@ -28,7 +28,8 @@ Navigeringsfältet skall också ha ett navigerings content som ska ha en bredd p
 `Height: 156px + (52px, navigeringsfältet)`   
 `Align-content: center`  
 `Flex-direction: column`  
-`Färg: #FFFFFF eller white`
+`Färg: #FFFFFF eller white`  
+`Skugga: 4px 6px #000 opacity: 0.2`
 
 ### Header content egenskaper:
 `Width: 65vw / Max-width: 1300px`    
@@ -60,7 +61,9 @@ Navigeringsfältet skall också ha ett navigerings content som ska ha en bredd p
 `Text färg: #FFFFFF eller white`  
 `Justify-content: center`  
 `Align-content: center`  
-`(Hover: Backgrounds-color: #FFFFFF eller white, opacity: 0.2 (Transition: 0.1s)`
+`(Hover: Backgrounds-color: #FFFFFF eller white, opacity: 0.2 (Transition: 0.1s)`  
+`Text storlek: 15px`  
+`Text Färg: #FFFFFF eller white`
 
 ### LOGO
 `Bild: Max-width: 150px / Max-height: 52px`    
@@ -70,23 +73,35 @@ Navigeringsfältet skall också ha ett navigerings content som ska ha en bredd p
 Sökfältet är ett fält som innehåller inputfält & en sökknapp. Söknappen ska vara längst till höger.
 
 ### Sökfält Egenskaper
-`Width: 300px`   
-`Height: 52px`  
+`Width: 600px`   
+`Height: 36px`  
 `Border: 1px solid #212121`  
+`Justify-content: space-between`  
 `Padding: 2px`
 
 ### Inputfält
 `Type: search`   
-`Width: 300px - 52px`   
+`Width: 600px - (40px + 2px)`   
 `Height: 52px`   
-`Font storlek: 20px #212121`
+`Font storlek: 20px #212121`  
+`Border: none`
 
 ### Sökknapp
-`Width: 52px`   
-`Height: 52px`  
+`Width: 40px`   
+`Height: 36px`  
 `Justify-content: center`   
 `Align-content: center`    
-`Färg: Secondary`   
+`Färg: Secondary` 
+`Border: none`   
+`Icon: 24px`  
+
+## Kundvagn
+`Width: 200px`  
+`Height: 52px`  
+`Färg: #FFFFFF eller white`  
+`Skugga: 4px 6px #000 opacity: 0.2`  
+`Justify-content: center`  
+`Align-content: center`  
 `Icon: 24px`
 
 ## Display knappar
