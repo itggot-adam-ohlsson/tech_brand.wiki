@@ -12,7 +12,7 @@ Roboto #212121
 #FFFFFF eller white
 
 ## Secondary färg
-# eller teal
+eller teal
 
 # Komponenter
 
