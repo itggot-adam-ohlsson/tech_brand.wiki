@@ -26,7 +26,7 @@ Navigeringsfältet skall också ha ett navigerings content som ska ha en bredd p
 ### Header egenskaper:
 Width: 100vw
 Height: 156px + (52px, navigeringsfältet)
-Justify-content: center
+Align-content: center
 Flex-direction: column
 Färg: #FFFFFF eller white
 
@@ -35,28 +35,32 @@ Width: 65vw / Max-width: 1300px
 Height: 156px
 Flex-direction: row
 Padding: 0 16px 0 16px
+Justify-content: space-between
 
 ### Navigeringsfältet
 Width: 100vw
 Height: 52px
 Justify-content: center
+Align-items: center
 Färg: Secondary
 
 ### Navigerings content
 Width: 65vw / Max-width: 1300px
 Height: 52px
+Justify-content: flex-start
 Align-items: center
 Flex-direction: row
 Padding: 0px 16px 0px 16px
 
 ### Navigeringsflikar 
-Width: 150px / Max-width: 150px (Flex-wrap)
+Width: 100px
 Height: 52px
+Padding: 16px (För att få ljuseffekten under när man hovrar över.)
 Färg: Secondary
 Text färg: #FFFFFF eller white
 Justify-content: center
 Align-content: center
-(Hover: Backgroundscolor: #FFFFFF eller white, opacity: 0.2 (Transition: 0.2s)
+(Hover: Backgrounds-color: #FFFFFF eller white, opacity: 0.2 (Transition: 0.2s)
 
 ### LOGO
 Bild: Max-width: 150px / Max-height: 52px
