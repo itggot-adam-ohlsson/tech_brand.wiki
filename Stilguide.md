@@ -163,4 +163,12 @@ Postnummer & Mobilnummer: `width: 140px`
 `Height: 400px`  
 `Flex-direction: column`  
 `Justify-content: center`  
-`Align-items center`
+`Align-items center`  
+
+# MOBIL  
+
+Allt: `flex-direction: column`  
+Main-content: `Width: 100vw`  
+News: Visa färre och ej viktiga nyheter  
+Navigeringsfält: Gör om till en meny  
+Kundvagn: Visa bara en kundvagnsikon
