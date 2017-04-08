@@ -108,7 +108,7 @@ Display knappar är till för de knappar som är lite större och ska synas mer 
 `Icon: 24px`
 
 ## Knappar
-`Max-width: 150px`  
+`Width: 100px`  
 `Height: 36px`  
 `Padding: 0 16px 0 16px`  
 `Justify-content: center`  
@@ -147,3 +147,20 @@ Detta är till för att visa alla andra nyheter eller tips till kunderna och ska
 `Width: 70vw`  
 `Max-width: 1300px`  
 `Height: 208px`  
+
+# Kundvagn  
+
+## Kundvagnlabels  
+Artiklar: `flex-grow: 3`  
+Töm kundvagn & Spara kundvagn: `flex-grow: 1` 
+
+## Betalning inputs  
+`Width: 300px`  
+Postnummer & Mobilnummer: `width: 140px`
+
+# Footer  
+`Width: 100vw`  
+`Height: 400px`  
+`Flex-direction: column`  
+`Justify-content: center`  
+`Align-items center`
