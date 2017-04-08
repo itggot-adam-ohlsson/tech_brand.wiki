@@ -129,7 +129,7 @@ Detta är containern som innehåller allt på sidan och är "barn" till body.
 `Width: 70vw / Max-width: 1300px`  
 `Padding: 16px`  
 `Flex-direction: column`  
-`Färg: #FFFFFF` 
+`Färg: #FFFFFF`   
 `Skugga: 4px 6px #000 opacity: 0.2`
 
 ## Media
