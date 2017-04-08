@@ -12,7 +12,7 @@
 `#FFFFFF eller white`
 
 ## Secondary färg
-`eller teal`
+#F44336 , #2196F3 , #009688 , #4CAF50 , #FFC107 , #607D8B
 
 # Komponenter
 
@@ -21,7 +21,7 @@ Header ska var den översta komponenten på sidan och innehålla LOGO, eventuell
 
 Alla komponenter skall gruppas ihop till header content som ska ha en bredd på 65vw och ha en left + right padding på 16px.
 
-Navigeringsfältet skall också ha ett navigerings content som ska ha en bredd på 65vw och en left + right padding på 16px.
+Navigeringsfältet skall också ha ett navigerings content som ska ha en bredd på 70vw och en left + right padding på 16px.
 
 ### Header egenskaper:
 `Width: 100vw`   
@@ -32,7 +32,7 @@ Navigeringsfältet skall också ha ett navigerings content som ska ha en bredd p
 `Skugga: 4px 6px #000 opacity: 0.2`
 
 ### Header content egenskaper:
-`Width: 65vw / Max-width: 1300px`    
+`Width: 70vw / Max-width: 1300px`    
 `Height: 156px`  
 `Flex-direction: row`  
 `Padding: 0 16px 0 16px`  
@@ -46,7 +46,7 @@ Navigeringsfältet skall också ha ett navigerings content som ska ha en bredd p
 `Färg: Secondary`
 
 ### Navigerings content
-`Width: 65vw / Max-width: 1300px`  
+`Width: 70vw / Max-width: 1300px`  
 `Height: 52px`  
 `Justify-content: flex-start`  
 `Align-items: center`  
@@ -56,7 +56,6 @@ Navigeringsfältet skall också ha ett navigerings content som ska ha en bredd p
 ### Navigeringsflikar 
 `Width: 100px`  
 `Height: 52px`  
-`Padding: 16px (För att få ljuseffekten under när man hovrar över.)`  
 `Färg: Secondary`  
 `Text färg: #FFFFFF eller white`  
 `Justify-content: center`  
@@ -64,6 +63,9 @@ Navigeringsfältet skall också ha ett navigerings content som ska ha en bredd p
 `(Hover: Backgrounds-color: #FFFFFF eller white, opacity: 0.2 (Transition: 0.1s)`  
 `Text storlek: 15px`  
 `Text Färg: #FFFFFF eller white`
+
+### Navigeringskategorier  
+`Flex-wrap: wrap`  
 
 ### LOGO
 `Bild: Max-width: 150px / Max-height: 52px`    
@@ -124,7 +126,7 @@ Detta är containern som innehåller allt på sidan och är "barn" till body.
 `Align-items: center`
 
 ## Huvud content
-`Width: 65vw / Max-width: 1300px`  
+`Width: 70vw / Max-width: 1300px`  
 `Padding: 16px`  
 `Flex-direction: column`  
 `Färg: #FFFFFF` 
@@ -132,12 +134,11 @@ Detta är containern som innehåller allt på sidan och är "barn" till body.
 
 ## Media
 Media är den delen som visas överst i huvud content och är en "slideshow" med viktiga nyheter eller erbjudanden.
-Width: 65vw / Max-width: 1300px
+Width: 70vw / Max-width: 1300px
 Height: 300px
 
 ## Nyheter & Tips
 Detta är till för att visa alla andra nyheter eller tips till kunderna och ska visas som block i olika höjder men samma bredd. De ska även "fadea" in när man scrollar till de. Detta ska finnas under median.
 
 ## Nyhets block
-`Width: 305px`  
 `Skugga: 4px 6px #000 opacity: 0.2`
