@@ -141,4 +141,9 @@ Height: 300px
 Detta är till för att visa alla andra nyheter eller tips till kunderna och ska visas som block i olika höjder men samma bredd. De ska även "fadea" in när man scrollar till de. Detta ska finnas under median.
 
 ## Nyhets block
-`Skugga: 4px 6px #000 opacity: 0.2`
+`Skugga: 4px 6px #000 opacity: 0.2`  
+
+## Produktblock
+`Width: 70vw`  
+`Max-width: 1300px`  
+`Height: 208px`  
